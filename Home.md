@@ -1,1 +1,1 @@
-Welcome to the gnozisbase wiki!
+# Welcome to the gnozisbase wiki!
